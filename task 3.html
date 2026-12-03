@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body{
+        background: powderblue;
+        border: 3px double maroon;
+            border-radius: 10px;
+            padding: 10px 20px;
+           
+           }  
+        legend{
+            color:blue;
+            background-color: beige;
+            font-style: italic;
+            text-align: justify;
+        }
+        fieldset{
+            padding:10px 20px;
+            justify-content: center;
+            margin-bottom: 10px;
+        
+        }
+        
+        </style>
+</head>
+<body>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStxJDaCElb7W9heVU7OBU0LFEqV47eL0reTq84GL-OoA&s=10" height=50px width=50px style=" display:flex;
+            text-align: center;
+        " >
+<h3 style="font-style: italic; font-size:22px; color:brown;text-align:justify;text-decoration: underline;display:flex">Student Registration Form</h3>
+<form action="" method="post">
+    <fieldset>
+        <legend>Sign-In</legend>
+
+        <label for="fullname">Full Name:</label>
+        <input id="fullname" name="fullname" required
+        type="text" maxlength="30" minlength="3"
+        placeholder="Enter fullname">
+        <br><br>
+
+        <label for="username">Username:</label>
+        <input id="username" name="username" required
+        type="text" maxlength="15" minlength="3"
+        placeholder="Enter Username">
+        <br><br>
+
+        <label for="address">Address:</label>
+        <input id="address" name="address" type="text"
+        placeholder="Enter address" required>
+        <br><br>
+
+        <label for="tel">Phone Number:</label>
+        <input type="tel" id="tel" name="phone"
+        pattern="[6-9][0-9]{9}" maxlength="10"
+        placeholder="Enter phone number" required>
+        <br><br>
+</fieldset>
+<fieldset>
+    <legend>Password</legend>
+        <label for="psw">Password:</label>
+        <input type="password" name="password"
+        required id="psw" placeholder="Enter Password">
+        <br><br>
+
+        <label for="cpsw">Confirm Password:</label>
+        <input type="password" name="confirmPassword"
+        required id="cpsw" placeholder="Confirm Password">
+        <br><br>
+</fieldset>
+<fieldset>
+    <legend>Personal Info</legend>
+        <label for="email">Email:</label>
+        <input type="email" name="email" required id="email">
+        <br><br>
+
+        <label for="DOB">DOB:</label>
+        <input type="date" name="DOB" id="DOB" required>
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Others"> Others
+        <br><br>
+
+</fieldset>
+<fieldset>
+    <legend>Additional Info</legend>
+        <label for="state">State:</label>
+        <select id="state" name="state" required>
+            <option value="">Choose State</option>
+            <option value="Andhra Pradesh">Andhra Pradesh</option>
+            <option value="Karnataka">Karnataka</option>
+            <option value="Kashmir">Kashmir</option>
+            <option value="Telangana">Telangana</option>
+            <option value="Tamil Nadu">Tamil Nadu</option>
+        </select>
+        <br><br>
+
+        <label>Skills:</label>
+        <input type="checkbox" name="skills" value="API">
+        API Integration and Testing
+
+        <input type="checkbox" name="skills" value="JWT">
+        JWT Authentication & OAuth
+
+        <input type="checkbox" name="skills" value="DB">
+        Schema Designing and DB Integration
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Cancel</button>
+
+    </fieldset>
+</form>
+
+</body>
+</html>
