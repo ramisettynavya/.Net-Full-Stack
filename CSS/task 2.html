@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Information</title>
+
+    <style>
+        * {
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f2f2f2;
+            margin: 20px;
+        }
+
+        p {
+            color: darkslategray;
+            font-size: 16px;
+        }
+
+        #main-title {
+            color: darkblue;
+            text-align: center;
+        }
+
+        /* 4. Class Selector */
+        .highlight {
+            color: darkred;
+            font-weight: bold;
+        }
+
+        /* 5. Grouping Selector */
+        h1, p {
+            margin-bottom: 15px;
+        }
+
+        /* 6. Descendant Selector */
+        div p {
+            background-color: #e0f0ff;
+            padding: 8px;
+        }
+
+        /* 7. Child Selector */
+        div > p {
+            border-left: 4px solid blue;
+        }
+
+        /* 8. Adjacent Sibling Selector */
+        h2 + p {
+            color: green;
+        }
+
+        /* 9. General Sibling Selector */
+        h2 ~ p {
+            font-style: italic;
+        }
+
+        /* 10. Attribute Selector */
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+
+        /* 11. Pseudo-class :hover */
+        button:hover {
+            background-color: darkblue;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* 12. Pseudo-class :focus */
+        input:focus {
+            background-color: lightyellow;
+            outline: 2px solid orange;
+        }
+
+        /* 13. :first-child */
+        li:first-child {
+            color: red;
+        }
+
+        /* 14. :last-child */
+        li:last-child {
+            color: green;
+        }
+
+        /* 15. :nth-child() */
+        li:nth-child(2) {
+            background-color: lightyellow;
+        }
+
+        /* 16. ::first-letter */
+        .description::first-letter {
+            font-size: 28px;
+            color: red;
+        }
+
+        /* 17. ::first-line */
+        .description::first-line {
+            font-weight: bold;
+        }
+
+        /* 18. ::before */
+        .course-list::before {
+            content: "Available Courses:";
+            color: blue;
+            font-weight: bold;
+        }
+
+        /* 19. ::after */
+        .course-list::after {
+            content: " End of Course List";
+            color: red;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: auto;
+            max-width: 700px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: steelblue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Course Heading -->
+        <h1 id="main-title">Course Information</h1>
+
+        <!-- Course Description -->
+        <h2>About Our Courses</h2>
+
+        <p class="description">
+            We provide different technical courses to help students
+            improve their knowledge and practical skills.
+        </p>
+
+        <p class="highlight">
+            All courses include practical learning and assignments.
+        </p>
+
+        <!-- Course List -->
+        <div>
+            <p class="course-list"></p>
+
+            <ul>
+                <li>Web Development</li>
+                <li>Artificial Intelligence</li>
+                <li>Machine Learning</li>
+                <li>Python Programming</li>
+            </ul>
+        </div>
+
+        <!-- Student Details -->
+        <h2>Student Details</h2>
+
+        <p>Enter your details below:</p>
+
+        <form>
+            <label>Student Name:</label><br>
+            <input type="text" placeholder="Enter your name">
+            <br><br>
+
+            <label>Email:</label><br>
+            <input type="email" placeholder="Enter your email">
+            <br><br>
+
+            <label>Roll Number:</label><br>
+            <input type="text" placeholder="Enter roll number">
+            <br><br>
+
+            <label>Select Course:</label><br>
+            <select>
+                <option>Web Development</option>
+                <option>Artificial Intelligence</option>
+                <option>Machine Learning</option>
+                <option>Python Programming</option>
+            </select>
+            <br><br>
+
+            <!-- Buttons -->
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+        </form>
+
+        <br>
+
+        <!-- Link -->
+        <p>
+            Visit
+            <a href="https://www.w3schools.com/css/" target="_blank">
+                CSS Tutorials
+            </a>
+            to learn more about CSS.
+        </p>
+
+    </div>
+
+</body>
+</html>
