@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+    <label for="username">Username:</label>
+        <input type="text" id="username" placeholder="Enter Username">
+        <br><br>
+    <label for="password">Password:</label>
+        <input type="password" id="psw" placeholder="Enter Password">
+        <br><br>
+    <button type="submit" onclick="checkLogin(event)">Login</button>
+    <button type="reset">Cancel</button>
+
+    </form>
+    <a href="home page.html">Back to Home</a>
+    <script>
+        let uname = document.getElementById("username");
+        let pswd = document.getElementById("psw");
+        function checkLogin(e) {
+            e.preventDefault()
+
+            let savedUser = localStorage.getItem("Username")
+            let savedPass = localStorage.getItem("password")
+
+            if (uname.value === savedUser && pswd.value === savedPass) {
+                sessionStorage.setItem("loggedIn", "true")
+                window.location.href = "home page.html"
+            }
+            else {
+                 alert("Invalid username or password.")
+                 window.location.href = "home page.html"
+            }
+        }
+        
+    </script>
+
+</body>
+</html>

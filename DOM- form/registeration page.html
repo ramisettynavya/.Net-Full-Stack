@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Register Form </h1>
+    <form>
+    <fieldset>
+
+    <label for="username">Username:</label>
+        <input type="text" id="username" placeholder="Enter Username">
+        <br><br>
+    <label for="password">Password:</label>
+        <input type="password" id="psw" placeholder="Enter Password">
+        <br><br>
+    <label for="">Role</label>
+        <input type="radio" name="role" value="User"> User
+        <input type="radio" name="role" value="Admin"> Admin
+        <br><br>
+    <button type="submit" onclick="getFormData(event)">Register</button>
+    <button type="reset">Cancel</button>
+    <script>
+        let uname = document.getElementById("username");
+        let pswd = document.getElementById("psw");
+        let roles = document.getElementsByName("role")
+        function getFormData(e) {
+            e.preventDefault()
+            console.log("Username :", uname.value);
+            console.log("Password :", pswd.value);
+            localStorage.setItem("Username", uname.value)
+            localStorage.setItem("password", pswd.value)
+            roles.forEach((input) => {
+                if (input.checked) {
+                    console.log(input.value);
+                }
+            })
+            window.location.href = "login page.html";
+            
+        }
+        
+    </script>
+    </fieldset>
+    </form>
+    <a href="home page.html">Back to Home</a>
+    
+</body>
+</html>
