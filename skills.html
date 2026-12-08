@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    input{
+        display:flex;
+        justify-content: center;
+        margin:10px;
+    }
+    ol{
+        display:flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+    
+</style>
+<body>
+    <h2><em>SkillSet</em></h2>
+    <input type="search" placeholder="Search Skills">
+    <fieldset>
+    <ol>
+        <li>Machine Learning</li>
+        <li>JavaScript</li>
+        <li>Gen AI</li>
+        <li>DBMS</li>
+        <li>OS</li>
+        <li>Full Stack</li>
+        <li>Front End</li>
+        <li>Back End</li>
+        <li>Computer Networks</li>
+        <li>Deep Learning</li>
+    </ol>
+    </fieldset>
+    <script>
+        let listItems=document.querySelectorAll("ol li")
+        let inputBox=document.querySelector("input")
+         input.addEventListener('click',()=>{
+             listItems.forEach((item) => {
+                item.style.display = "block"
+            })
+        })
+
+        inputBox.addEventListener('keyup',()=>{
+            let searchskill=inputBox.value;
+            searchskill=searchskill.toLowerCase()
+            listItems.forEach((item)=>{
+                item.style.display=item.textContent.toLowerCase().includes(searchskill)?"block":"none"
+
+            })
+
+
+        })
+    </script>
+
+    
+</body>
+</html>
