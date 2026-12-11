@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Navya Ramisetty, B.Tech CSE (AI & ML) student building ML, computer vision and full-stack projects.">
+    <title>Navya Ramisetty | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #faf7f2;
+            --surface: #ffffff;
+            --text: #1f1b2e;
+            --muted: #6b6679;
+            --accent: #6d3ff2;
+            --accent-soft: #ece6ff;
+            --border: #e6e0d6;
+            --radius: 16px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #14111f;
+                --surface: #1d1930;
+                --text: #f1eefb;
+                --muted: #a39dbb;
+                --accent: #a78bfa;
+                --accent-soft: #2b2447;
+                --border: #2d2745;
+            }
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+        }
+
+        h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; line-height: 1.2; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        .wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+
+        /* NAV */
+        nav {
+            position: sticky; top: 0; z-index: 10;
+            background: color-mix(in srgb, var(--bg) 88%, transparent);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+        }
+        nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+        .logo { font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.25rem; color: var(--text); }
+        .logo span { color: var(--accent); }
+        nav ul { display: flex; gap: 22px; list-style: none; flex-wrap: wrap; }
+        nav ul a { color: var(--muted); font-size: .92rem; font-weight: 500; }
+        nav ul a:hover { color: var(--accent); text-decoration: none; }
+
+        /* HERO */
+        .hero { padding: 90px 0 70px; }
+        .hero .tag {
+            display: inline-block; background: var(--accent-soft); color: var(--accent);
+            padding: 6px 14px; border-radius: 999px; font-size: .85rem; font-weight: 600; margin-bottom: 22px;
+        }
+        .hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); margin-bottom: 18px; }
+        .hero h1 em { font-style: normal; color: var(--accent); }
+        .hero p { max-width: 620px; color: var(--muted); font-size: 1.1rem; margin-bottom: 30px; }
+
+        .btn {
+            display: inline-block; padding: 12px 24px; border-radius: 999px;
+            font-weight: 600; font-size: .95rem; margin-right: 10px; margin-bottom: 10px;
+        }
+        .btn.primary { background: var(--accent); color: #fff; }
+        .btn.ghost { border: 1.5px solid var(--border); color: var(--text); }
+        .btn:hover { text-decoration: none; transform: translateY(-2px); transition: transform .15s; }
+
+        .stats { display: flex; gap: 34px; margin-top: 40px; flex-wrap: wrap; }
+        .stat strong { display: block; font-family: 'Fraunces', serif; font-size: 1.9rem; color: var(--accent); }
+        .stat span { font-size: .85rem; color: var(--muted); }
+
+        /* SECTIONS */
+        section { padding: 64px 0; }
+        .section-title { font-size: 2rem; margin-bottom: 8px; }
+        .section-sub { color: var(--muted); margin-bottom: 36px; }
+
+        .card {
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: var(--radius); padding: 26px;
+        }
+
+        /* ABOUT */
+        .about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; }
+        .about-grid p + p { margin-top: 14px; }
+        .facts { list-style: none; }
+        .facts li { padding: 10px 0; border-bottom: 1px dashed var(--border); font-size: .94rem; }
+        .facts li:last-child { border-bottom: none; }
+        .facts b { display: block; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+
+        /* SKILLS */
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+        .skills-grid h3 { font-size: 1.1rem; margin-bottom: 14px; }
+        .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+        .chip {
+            background: var(--accent-soft); color: var(--accent);
+            padding: 5px 12px; border-radius: 999px; font-size: .82rem; font-weight: 500;
+        }
+
+        /* PROJECTS */
+        .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+        .project { display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
+        .project:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(109, 63, 242, .12); }
+        .project .status {
+            font-size: .75rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em;
+            color: var(--accent); margin-bottom: 8px;
+        }
+        .project h3 { font-size: 1.25rem; margin-bottom: 10px; }
+        .project p { color: var(--muted); font-size: .94rem; margin-bottom: 14px; flex: 1; }
+        .project ul { margin: 0 0 16px 18px; color: var(--muted); font-size: .9rem; }
+        .project .links a { font-weight: 600; font-size: .9rem; margin-right: 16px; }
+
+        /* TIMELINE */
+        .timeline { border-left: 2px solid var(--border); padding-left: 28px; }
+        .t-item { position: relative; margin-bottom: 32px; }
+        .t-item::before {
+            content: ""; position: absolute; left: -37px; top: 6px;
+            width: 14px; height: 14px; border-radius: 50%;
+            background: var(--accent); border: 3px solid var(--bg);
+        }
+        .t-item h3 { font-size: 1.15rem; }
+        .t-item .meta { color: var(--muted); font-size: .88rem; margin-bottom: 6px; }
+        .t-item p { font-size: .95rem; }
+
+        /* CERTS */
+        .certs { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+        .cert {
+            background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+            padding: 14px 16px; font-size: .92rem; font-weight: 500;
+        }
+        .cert small { display: block; color: var(--muted); font-weight: 400; font-size: .8rem; margin-top: 2px; }
+
+        /* CONTACT */
+        .contact { text-align: center; }
+        .contact p { color: var(--muted); max-width: 520px; margin: 0 auto 26px; }
+
+        footer { text-align: center; padding: 30px 0; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--border); }
+
+        @media (max-width: 760px) {
+            .about-grid { grid-template-columns: 1fr; }
+            nav ul { gap: 14px; }
+            nav ul a { font-size: .82rem; }
+            .hero { padding-top: 60px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="wrap">
+            <a href="#top" class="logo">Navya<span>.</span></a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="top">
+        <div class="wrap">
+            <span class="tag">Open to internships &amp; projects: AI/ML and core CS</span>
+            <h1>Hi, I'm <em>Navya Ramisetty</em>.<br>I build intelligent, useful software.</h1>
+            <p>Final-year B.Tech CSE (AI &amp; ML) student working across machine learning, computer vision and full-stack development, from fraud detection to explainable medical imaging.</p>
+            <a class="btn primary" href="#projects">View my work</a>
+            <a class="btn ghost" href="https://github.com/ramisettynavya" target="_blank" rel="noopener">GitHub</a>
+
+            <div class="stats">
+                <div class="stat"><strong>8.98</strong><span>CGPA</span></div>
+                <div class="stat"><strong>97.16%</strong><span>ViT pneumonia test accuracy</span></div>
+                <div class="stat"><strong>10+</strong><span>Certifications</span></div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="wrap">
+            <h2 class="section-title">About me</h2>
+            <p class="section-sub">A bit about who I am and what I care about.</p>
+            <div class="about-grid">
+                <div class="card">
+                    <p>I'm a final-year Computer Science (AI &amp; ML) student at Seshadri Rao Gudlavalleru Engineering College, with a long-standing interest in machine learning and computer vision.</p>
+                    <p>I like taking a model from a notebook to something people can actually use: deployed apps, clear interfaces and results that can be explained. My recent work includes a Vision Transformer that shows <em>which part of a chest X-ray</em> drove its decision, and a full-stack UPI fraud detection platform.</p>
+                    <p>Beyond code, I enjoy UI/UX design and creative work.</p>
+                </div>
+                <div class="card">
+                    <ul class="facts">
+                        <li><b>Education</b>B.Tech CSE (AI &amp; ML), JNTUK</li>
+                        <li><b>College</b>SRGEC, Gudlavalleru</li>
+                        <li><b>Expected graduation</b>2027</li>
+                        <li><b>Location</b>Andhra Pradesh, India</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="wrap">
+            <h2 class="section-title">Skills</h2>
+            <p class="section-sub">Tools and technologies I work with.</p>
+            <div class="skills-grid">
+                <div class="card">
+                    <h3>Machine Learning &amp; Computer Vision</h3>
+                    <div class="chips">
+                        <span class="chip">Python</span><span class="chip">Machine Learning</span><span class="chip">SVM</span>
+                        <span class="chip">Computer Vision</span><span class="chip">OpenCV</span><span class="chip">YOLOv8</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Deep Learning, Gen AI &amp; LLMs</h3>
+                    <div class="chips">
+                        <span class="chip">Deep Learning</span><span class="chip">CNNs</span><span class="chip">Vision Transformers</span>
+                        <span class="chip">Explainable AI</span><span class="chip">Generative AI</span><span class="chip">LLMs</span>
+                        <span class="chip">Prompt Engineering</span><span class="chip">RAG</span><span class="chip">Groq API</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Web &amp; Full-stack</h3>
+                    <div class="chips">
+                        <span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Node.js</span>
+                        <span class="chip">Flask</span><span class="chip">Streamlit</span><span class="chip">HTML / CSS / JS</span>
+                        <span class="chip">REST APIs</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Cloud &amp; Platforms</h3>
+                    <div class="chips">
+                        <span class="chip">AWS</span><span class="chip">ServiceNow</span><span class="chip">SAP ABAP Cloud</span>
+                        <span class="chip">Salesforce Agentforce</span><span class="chip">Vercel</span><span class="chip">Git &amp; GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="wrap">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-sub">Selected work, from research to deployment.</p>
+            <div class="projects">
+
+                <article class="card project">
+                    <span class="status">Completed &middot; Final-year project</span>
+                    <h3>PneumoVision: Explainable Pneumonia Detection</h3>
+                    <p>Attention-based deep learning framework that detects pneumonia from chest X-rays using a Vision Transformer, benchmarked against a CNN, with attention heatmaps showing which lung regions drove the decision.</p>
+                    <ul>
+                        <li>ViT-B/16: <b>97.16%</b> test accuracy vs ResNet50 <b>95.34%</b></li>
+                        <li>Attention-rollout heatmaps and a plain-language report</li>
+                        <li>Deployed as a Streamlit web app</li>
+                    </ul>
+                    <div class="links">
+                        <a href="https://pneumoniadetection-usingvit.streamlit.app/" target="_blank" rel="noopener">Live demo &rarr;</a>
+                        <a href="https://github.com/ramisettynavya" target="_blank" rel="noopener">Code &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card project">
+                    <span class="status">Deployed</span>
+                    <h3>SecurePay AI: UPI &amp; SMS Scam Detection</h3>
+                    <p>Full-stack fraud detection platform that flags suspicious UPI transactions and scam SMS messages using a machine learning classifier, with a responsive React interface.</p>
+                    <ul>
+                        <li>React, TypeScript and Node.js</li>
+                        <li>SVM-based fraud classifier</li>
+                        <li>Hosted on Vercel</li>
+                    </ul>
+                    <div class="links">
+                        <a href="https://securepay-ai.vercel.app/" target="_blank" rel="noopener">Live demo &rarr;</a>
+                        <a href="https://github.com/ramisettynavya" target="_blank" rel="noopener">Code &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card project">
+                    <span class="status">Generative AI project</span>
+                    <h3>LabMate: AI Coding Assistant for Lab Subjects</h3>
+                    <p>An LLM-powered assistant that helps students with code for their college lab subjects, with answers scoped to the subject they pick.</p>
+                    <ul>
+                        <li>Ask, Generate and Debug modes with subject-specific prompts (C, DS, ML, ADS, DL, CNS)</li>
+                        <li>Flask backend using the Groq API, plain HTML/CSS/JS frontend with syntax highlighting</li>
+                    </ul>
+                    <div class="links">
+                        <a href="https://labmate-frontend-ten.vercel.app/" target="_blank" rel="noopener">Live demo &rarr;</a>
+                        <a href="https://github.com/ramisettynavya/labmate-frontend" target="_blank" rel="noopener">Code &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card project">
+                    <span class="status">Team project</span>
+                    <h3>CivicConnect</h3>
+                    <p>AI-powered civic issue reporting and governance platform that helps citizens report local problems and helps authorities track and resolve them.</p>
+                    <ul>
+                        <li>Built with a team of four under faculty guidance</li>
+                        <li>Covers reporting, categorisation and tracking workflow</li>
+                    </ul>
+                    <div class="links">
+                        <a href="https://github.com/Abdul-Rahman-2005/CivicConnect" target="_blank" rel="noopener">Code &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card project">
+                    <span class="status">Completed</span>
+                    <h3>Automated Pollen Grain Classification</h3>
+                    <p>CNN-based image classifier that identifies pollen grain types, wrapped in a Flask app for easy use.</p>
+                    <ul>
+                        <li><b>87.6%</b> classification accuracy</li>
+                        <li>Deployed with Flask</li>
+                    </ul>
+                    <div class="links">
+                        <a href="https://github.com/ramisettynavya" target="_blank" rel="noopener">Code &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card project">
+                    <span class="status">Completed &middot; ServiceNow</span>
+                    <h3>Car Rental Request Automation</h3>
+                    <p>End-to-end workflow in ServiceNow where users request a rental car through a Service Catalog, with approvals, task assignment and notifications automated.</p>
+                    <ul>
+                        <li>Service Catalog, Business Rules and Flow Designer</li>
+                        <li>Built and tested in my own developer instance</li>
+                    </ul>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="wrap">
+            <h2 class="section-title">Experience &amp; Education</h2>
+            <p class="section-sub">Where I've learned and worked.</p>
+            <div class="timeline">
+                <div class="t-item">
+                    <h3>Machine Learning &amp; AWS Cloud Computing Intern</h3>
+                    <div class="meta">SmartBridge Educational Services</div>
+                    <p>Completed internship tracks in machine learning and AWS cloud computing, building hands-on projects and earning an AWS cloud certification.</p>
+                </div>
+                <div class="t-item">
+                    <h3>B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</h3>
+                    <div class="meta">Seshadri Rao Gudlavalleru Engineering College (JNTUK) &middot; Expected 2027 &middot; CGPA 8.98</div>
+                    <p>Coursework and projects across machine learning, deep learning, generative AI, agentic AI and reinforcement learning.</p>
+                </div>
+                <div class="t-item">
+                    <h3>Hackathons &amp; Competitions</h3>
+                    <div class="meta">PSCMR Hackathon &middot; SRGEC Hackathon &middot; Online Designathon &middot; TCS CodeVita Season 13</div>
+                    <p>Participated in hackathons at PSCMR and SRGEC and in an online designathon, and ranked 8,650 in TCS CodeVita Season 13.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications">
+        <div class="wrap">
+            <h2 class="section-title">Certifications</h2>
+            <p class="section-sub">Credentials I've earned along the way.</p>
+            <div class="certs">
+                <div class="cert">ServiceNow Certified System Administrator<small>ServiceNow</small></div>
+                <div class="cert">ServiceNow Certified Application Developer<small>ServiceNow</small></div>
+                <div class="cert">SAP Certified Back-End Developer, ABAP Cloud<small>SAP</small></div>
+                <div class="cert">Salesforce Agentforce Specialist<small>Salesforce</small></div>
+                <div class="cert">AWS Cloud Computing<small>SmartBridge &middot; ID: VIP-AWSCC-2026-0738</small></div>
+                <div class="cert">IBM AI Fundamentals<small>IBM</small></div>
+                <div class="cert">Large Language Models<small>NPTEL, IIT Madras</small></div>
+                <div class="cert">Privacy &amp; Security in Online Social Media<small>NPTEL, IIIT Hyderabad &middot; Elite grade</small></div>
+                <div class="cert">Quantum Computing<small>Qubitech</small></div>
+                <div class="cert">CS-101<small>Stanford</small></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="wrap">
+            <h2 class="section-title">Let's connect</h2>
+            <p>I'm open to internships and projects in AI/ML as well as core computer science and software development. If you'd like to collaborate or just say hello, reach out.</p>
+            <!-- TODO: replace with your real email and LinkedIn URLs -->
+            <a class="btn primary" href="rnavya2006@gmail.com">Email me</a>
+            <a class="btn ghost" href="https://www.linkedin.com/in/navya-ramisetty/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn ghost" href="https://github.com/ramisettynavya" target="_blank" rel="noopener">GitHub</a>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Navya Ramisetty
+    </footer>
+
+</body>
+</html>
