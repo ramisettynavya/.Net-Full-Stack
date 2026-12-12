@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Student Information Management</title>
+</head>
+<body>
+
+    <h2>Student Information Management</h2>
+    <p>JavaScript Fundamentals Practical Task</p>
+
+    <pre id="output"></pre>
+
+    <script>
+
+        // 1. JAVASCRIPT INTRODUCTION AND TOKENS
+        // Keywords, identifiers, literals, operators and separators
+
+        let studentName = "Navya";
+        const marks = 85;
+
+        console.log("Student:", studentName, "| Marks:", marks + 10);
+
+
+        // 2. VARIABLES
+
+        // var: allows redeclaration and reassignment
+        var college = "SRGEC";
+        var college = "SRGEC Gudlavalleru";
+
+        // let: allows reassignment
+        let semester = 7;
+        semester = 8;
+
+        // const: cannot be reassigned
+        const rollNumber = "22481A0501";
+
+        console.log("Variables:", college, semester, rollNumber);
+
+
+        // 3. HOISTING
+
+        // var hoisting
+        console.log("Var hoisting:", x);
+        var x = 10;
+
+        // let hoisting
+        try {
+            console.log(y);
+        } catch (error) {
+            console.log("Let hoisting:", error.name);
+        }
+        let y = 20;
+
+        // const hoisting
+        try {
+            console.log(z);
+        } catch (error) {
+            console.log("Const hoisting:", error.name);
+        }
+        const z = 30;
+
+
+        // 4. DATA TYPES
+
+        let age = 21;                   // Number
+        let name = "Navya";             // String
+        let isStudent = true;           // Boolean
+        let address;                    // Undefined
+        let result = null;              // Null
+        let phone = 9876543210n;        // BigInt
+        let id = Symbol("studentID");   // Symbol
+        let student = {                 // Object
+            name: "Navya",
+            marks: 85
+        };
+
+        console.log("Data Types:",
+            typeof age,
+            typeof name,
+            typeof isStudent,
+            typeof address,
+            typeof result,
+            typeof phone,
+            typeof id,
+            typeof student
+        );
+
+
+        // 5. ARRAY BUILT-IN FUNCTIONS
+
+        // Creating an array of 10 students
+        let students = [
+            "Navya", "Ravi", "Sneha", "Anil", "Kiran",
+            "Divya", "Harsha", "Pooja", "Vamsi", "Lakshmi"
+        ];
+
+        console.log("Original Array:", students.join(", "));
+
+        // Adding and removing elements
+        students.push("Teja");
+        students.pop();
+        students.shift();
+        students.unshift("Navya");
+
+        // Extracting and replacing elements
+        let sliced = students.slice(1, 4);
+        students.splice(1, 2, "Mohan");
+
+        // Searching elements
+        let index = students.indexOf("Kiran");
+        let exists = students.includes("Divya");
+
+        // Combining arrays
+        let combined = students.concat(["Rohit"]);
+
+        // Reversing and sorting
+        let reversed = [...students].reverse();
+        let sorted = [...students].sort();
+
+        // Iterating and transforming
+        students.forEach((name) => console.log(name));
+
+        let mapped = students.map(name => name.toUpperCase());
+        let filtered = students.filter(name => name.length > 5);
+        let found = students.find(name => name.startsWith("K"));
+
+        // Displaying final results
+        console.log("Updated Array:", students);
+        console.log("Slice:", sliced, "| Index:", index, "| Includes:", exists);
+        console.log("Join:", students.join(" - "));
+        console.log("Concat:", combined);
+        console.log("Reverse:", reversed);
+        console.log("Sort:", sorted);
+        console.log("Map:", mapped);
+        console.log("Filter:", filtered);
+        console.log("Find:", found);
+
+
+        // Display console output on the webpage
+        const originalLog = console.log;
+
+        console.log = function (...args) {
+            originalLog.apply(console, args);
+            document.getElementById("output").textContent +=
+                args.map(item =>
+                    typeof item === "object" && item !== null
+                        ? JSON.stringify(item)
+                        : String(item)
+                ).join(" ") + "\n";
+        };
+
+    </script>
+
+</body>
+</html>
