@@ -1,0 +1,1 @@
+{"version":3,"file":"Employee.d.ts","sourceRoot":"","sources":["../../src/models/Employee.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,GAAG,EAAE,MAAM,kCAAkC,CAAC;AAEvD,qBAAa,QAAQ;IACjB,UAAU,EAAC,GAAG,CAAC;IACf,YAAY,UAAU,EAAC,GAAG,EAEzB;IACD,UAAU,IAAG,GAAG,CAEf;CACJ"}

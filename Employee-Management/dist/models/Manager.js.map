@@ -1,0 +1,1 @@
+{"version":3,"file":"Manager.js","sourceRoot":"","sources":["../../src/models/Manager.ts"],"names":[],"mappings":"AACA,MAAM,OAAO,OAAO;IAEZ,YAAY,cAAkB;QAC1B,IAAI,CAAC,cAAc,GAAC,cAAc,CAAA;IACtC,CAAC;IACD,UAAU;QACN,OAAO,IAAI,CAAC,cAAc,CAAA;IAC9B,CAAC;CACR"}

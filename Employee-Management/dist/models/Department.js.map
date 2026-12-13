@@ -1,0 +1,1 @@
+{"version":3,"file":"Department.js","sourceRoot":"","sources":["../../src/models/Department.ts"],"names":[],"mappings":"AAGA,MAAM,OAAO,UAAU;IAEnB,YAAY,WAAgB;QACxB,IAAI,CAAC,WAAW,GAAC,WAAW,CAAA;IAChC,CAAC;IACD,UAAU;QACN,OAAO,IAAI,CAAC,WAAW,CAAA;IAC3B,CAAC;CACJ"}
