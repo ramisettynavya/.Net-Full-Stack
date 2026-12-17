@@ -1,0 +1,40 @@
+
+<h1>All Students</h1>
+
+<div class="students-container">
+
+  @if (filteredStudents.includes(allstudents[0])) {
+    <app-student-card [student]="allstudents[0]">
+    </app-student-card>
+  }
+
+  @if (filteredStudents.includes(allstudents[1])) {
+    <app-student-card [student]="allstudents[1]">
+    </app-student-card>
+  }
+
+  @if (filteredStudents.includes(allstudents[2])) {
+    <app-student-card [student]="allstudents[2]">
+    </app-student-card>
+  }
+
+  @if (filteredStudents.includes(allstudents[3])) {
+    <app-student-card [student]="allstudents[3]">
+    </app-student-card>
+  }
+
+  @if (filteredStudents.includes(allstudents[4])) {
+    <app-student-card [student]="allstudents[4]">
+    </app-student-card>
+  }
+
+  @if (filteredStudents.includes(allstudents[5])) {
+    <app-student-card [student]="allstudents[5]">
+    </app-student-card>
+  }
+
+  @if (filteredStudents.length === 0) {
+    <h2>No students found!</h2>
+  }
+
+</div>
