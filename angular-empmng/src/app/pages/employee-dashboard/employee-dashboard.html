@@ -1,0 +1,57 @@
+<div class="container mt-4">
+
+  <!-- Welcome Section -->
+  <div class="card shadow p-4 mb-4">
+    <h2 class="text-primary">Welcome, {{ employee.name }}!</h2>
+    <p class="text-muted">Welcome to your Employee Dashboard.</p>
+  </div>
+
+  <!-- Employee Profile -->
+  <div class="card shadow p-4 mb-4">
+    <h4 class="mb-3">My Profile</h4>
+
+    <p><strong>Name:</strong> {{ employee.name }}</p>
+    <p><strong>Email:</strong> {{ employee.email }}</p>
+    <p><strong>Department:</strong> {{ employee.department }}</p>
+    <p><strong>Designation:</strong> {{ employee.designation }}</p>
+  </div>
+
+  <!-- Assigned Tasks -->
+  <div class="card shadow p-4">
+    <h4 class="mb-3">My Assigned Tasks</h4>
+
+    <table class="table table-bordered table-striped">
+      <thead class="table-dark">
+        <tr>
+          <th>Task ID</th>
+          <th>Task</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let task of tasks">
+          <td>{{ task.id }}</td>
+          <td>{{ task.title }}</td>
+
+          <td [ngSwitch]="task.status">
+
+            <span *ngSwitchCase="'Completed'" class="badge bg-success">
+              Completed
+            </span>
+
+            <span *ngSwitchCase="'In Progress'" class="badge bg-warning text-dark">
+              In Progress
+            </span>
+
+            <span *ngSwitchCase="'Pending'" class="badge bg-danger">
+              Pending
+            </span>
+
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>

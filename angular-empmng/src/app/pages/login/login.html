@@ -1,0 +1,74 @@
+
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-5">
+
+      <div class="card shadow">
+
+        <div class="card-header bg-primary text-white text-center">
+          <h3>Employee Management Login</h3>
+        </div>
+
+        <div class="card-body">
+
+          <form (submit)="$event.preventDefault(); login()">
+
+            <!-- Email -->
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+
+              <input
+                type="email"
+                class="form-control"
+                [value]="email"
+                (input)="email = $any($event.target).value"
+                placeholder="Enter Email"
+                required
+              >
+            </div>
+
+            <!-- Password -->
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+
+              <input
+                type="password"
+                class="form-control"
+                [value]="password"
+                (input)="password = $any($event.target).value"
+                placeholder="Enter Password"
+                required
+              >
+            </div>
+
+            <!-- Role -->
+            <div class="mb-3">
+              <label class="form-label">Select Role</label>
+
+              <select
+                class="form-select"
+                [value]="role"
+                (change)="role = $any($event.target).value"
+              >
+                <option value="Admin">Admin</option>
+                <option value="Employee">Employee</option>
+              </select>
+            </div>
+
+            <!-- Error -->
+            <div *ngIf="errorMessage" class="alert alert-danger">
+              {{ errorMessage }}
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+              Login
+            </button>
+
+          </form>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>

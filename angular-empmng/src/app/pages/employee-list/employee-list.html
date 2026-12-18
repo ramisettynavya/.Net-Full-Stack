@@ -1,0 +1,36 @@
+
+<div class="container mt-4">
+
+  <div class="card shadow p-4">
+
+    <h2 class="text-primary mb-3">Employee List</h2>
+
+    <table class="table table-bordered table-striped">
+
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Department</th>
+          <th>Designation</th>
+          <th>Salary</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let emp of employeeList">
+          <td>{{ emp.id }}</td>
+          <td>{{ emp.name }}</td>
+          <td>{{ emp.email }}</td>
+          <td>{{ emp.department }}</td>
+          <td>{{ emp.designation }}</td>
+          <td>₹{{ emp.salary }}</td>
+        </tr>
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>
