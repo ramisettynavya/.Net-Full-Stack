@@ -1,0 +1,102 @@
+
+<div class="container mt-4 ">
+
+  <h2 class="text-center text-info mb-4">
+    Movie Cards
+  </h2>
+
+  <div class="row g-4">
+
+    @for (movie of allmovies; track movie.MovieID) {
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3 "appAppMovieHighlight>
+
+        <div class="card h-100 shadow " appAppMovieHighlight [appTrendingMovie]="movie.Rating">
+
+          <img 
+            [src]="movie.MoviePoster" 
+            class="card-img-top"
+            alt="Movie Poster"
+            style="height: 300px; object-fit: cover;"
+          >
+
+          <div class="card-body"appAppMovieHighlight>
+
+            <h5 class="card-title text-primary">
+              {{movie.MovieName | uppercase}}
+            </h5>
+
+            <p class="card-text">
+              <strong>Language:</strong> {{movie.Language}}
+            </p>
+
+            <p class="card-text">
+              <strong>Genre:</strong> {{movie.Genre}}
+            </p>
+
+            <p class="card-text">
+              <strong>Description:</strong> {{movie.Description}}
+            </p>
+
+            <p class="card-text">
+              <strong>Release Date:</strong> {{movie.ReleaseDate| date:'dd-MM-yyyy'}}
+            </p>
+
+            <p class="card-text">
+              <strong>Ticket Price:</strong> ₹{{movie.TicketPrice | currency:'INR':'symbol'}}
+            </p>
+
+              <strong>Discount:</strong><h4 [ngStyle]="{'color':movie.DiscountPercentage>=10?'green':'red'}"> {{movie.DiscountPercentage}}%</h4>
+            
+
+              <strong>Rating:</strong> <h3 [ngStyle]="{
+  'color': movie.Rating >= 8 ? 'green' :
+           movie.Rating >= 5 ? 'orange' : 'red'
+}"> {{movie.Rating | number:'1.1-1'}} </h3>
+            
+
+            <p class="card-text">
+              @if(movie.AvailableSeats==0){
+              <strong class="badge bg-danger">Sold Out</strong>
+              }
+              @else{
+              <strong>Available Seats:</strong> {{movie.AvailableSeats}}
+              }
+            </p>
+
+            <p class="card-text">
+              <strong>Status:</strong>
+              <span class="badge"
+    [ngClass]="{
+      'bg-success': movie.Status.includes('Now Showing'),
+      'bg-warning': movie.Status.includes('Coming Soon'),
+      'bg-danger': movie.Status.includes('Housefull')
+    }">
+    {{movie.Status}}
+  </span>
+            </p>
+            <p class="card-text">
+            @if(movie.Status.includes('Now Showing') && movie.AvailableSeats!=0){
+              <button class="bg-success-subtle">Book Now</button>
+            }
+            @else if(movie.Status.includes('Coming Soon')){
+              <button class="bg-warning-subtle">Advance Booking Not Started</button>
+
+            }
+            @else{
+              <button class="bg-danger-subtle">No Show</button>
+            }
+            </p>
+            
+
+          </div>
+
+        </div>
+
+      </div>
+
+    }
+
+  </div>
+
+</div>
