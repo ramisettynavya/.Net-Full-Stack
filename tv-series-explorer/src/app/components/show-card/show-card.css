@@ -1,0 +1,38 @@
+
+.show-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.show-card:hover {
+  transform: translateY(-5px);
+}
+
+.show-image {
+  height: 280px;
+  object-fit: cover;
+}
+
+.no-image {
+  height: 280px;
+  background-color: #e9ecef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+}
+
+.card-body {
+  padding: 18px;
+}
+
+.card-title {
+  color: #212529;
+  min-height: 28px;
+}
+
+.card-body p {
+  font-size: 14px;
+}

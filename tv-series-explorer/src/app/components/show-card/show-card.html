@@ -1,0 +1,60 @@
+
+<div class="card h-100">
+
+  @if (show.image?.medium) {
+    <img
+      [src]="show.image.medium"
+      [alt]="show.name"
+      class="card-img-top"
+      style="height: 250px; object-fit: cover;"
+      (error)="$any($event.target).style.display='none'">
+  }
+  @else {
+    <div class="p-5 text-center">
+      No Image Available
+    </div>
+  }
+
+  <div class="card-body">
+
+    <h5 class="card-title">{{ show.name }}</h5>
+
+    <p>
+      <strong>Language:</strong>
+      {{ show.language || 'Not Available' }}
+    </p>
+
+    <p>
+      <strong>Genres:</strong>
+      {{ show.genres | genreFormat }}
+    </p>
+
+    <p>
+      <strong>Rating:</strong>
+      {{ show.rating?.average ?? 'Not Rated' }}
+    </p>
+
+    <p>
+      <strong>Rating Status:</strong>
+      {{ show.rating?.average | ratingStatus }}
+    </p>
+
+    <p>
+      <strong>Runtime:</strong>
+      {{ show.runtime | runtimeFormat }}
+    </p>
+
+    <p>
+      <strong>Status:</strong>
+      {{ show.status | showStatus }}
+    </p>
+
+    <a
+      [routerLink]="['/shows', show.id]"
+      class="btn btn-primary">
+      View Details
+    </a>
+
+  </div>
+
+</div>
