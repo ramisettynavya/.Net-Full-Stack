@@ -1,0 +1,37 @@
+import { AbstractControl, ValidationErrors, ValidatorFn } from '@angular/forms';
+
+export function passwordStrengthValidator(): ValidatorFn {
+
+  return (control: AbstractControl): ValidationErrors | null => {
+
+    const value = control.value || '';
+
+    const errors: any = {};
+
+    if (value.length < 6) {
+      errors.minLength = true;
+    }
+
+    if (!/[A-Z]/.test(value)) {
+      errors.uppercase = true;
+    }
+
+    if (!/[a-z]/.test(value)) {
+      errors.lowercase = true;
+    }
+
+    if (!/[0-9]/.test(value)) {
+      errors.number = true;
+    }
+
+    if (!/[^A-Za-z0-9\s]/.test(value)) {
+      errors.specialCharacter = true;
+    }
+
+    if (/\s/.test(value)) {
+      errors.whitespace = true;
+    }
+
+    return Object.keys(errors).length ? errors : null;
+  };
+}

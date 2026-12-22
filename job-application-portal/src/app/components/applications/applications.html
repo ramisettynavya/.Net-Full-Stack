@@ -1,0 +1,60 @@
+
+<h2 class="mb-4">Applications List</h2>
+
+<div class="mb-3">
+  <input
+    type="text"
+    class="form-control"
+    placeholder="Search by name, email or job role"
+    [(ngModel)]="searchText">
+</div>
+
+@if (filteredApplications.length > 0) {
+
+  <div class="table-responsive">
+    <table class="table table-bordered table-striped">
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Job Role</th>
+          <th>Qualification</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (app of filteredApplications; track app.id) {
+          <tr>
+            <td>{{ app.id }}</td>
+            <td>{{ app.personalInformation.fullName }}</td>
+            <td>{{ app.personalInformation.email }}</td>
+            <td>{{ app.professionalInformation.jobRole }}</td>
+            <td>{{ app.educationalInformation.qualification }}</td>
+            <td>
+              <a
+                class="btn btn-primary btn-sm me-2"
+                [routerLink]="['/applications', app.id]">
+                View
+              </a>
+
+              <button
+                class="btn btn-danger btn-sm"
+                (click)="deleteApplication(app.id)">
+                Delete
+              </button>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+} @else {
+  <div class="alert alert-info">
+    No applications found.
+  </div>
+}
+
+<a routerLink="/apply" class="btn btn-success">Apply for a Job</a>
