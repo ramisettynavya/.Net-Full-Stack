@@ -1,0 +1,20 @@
+C:\Users\girij\OneDrive\Desktop\full stack\banking-management\obj\Debug\net10.0\banking-management.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\girij\OneDrive\Desktop\full stack\banking-management\obj\Debug\net10.0\banking-management.AssemblyInfoInputs.cache
+C:\Users\girij\OneDrive\Desktop\full stack\banking-management\obj\Debug\net10.0\banking-management.AssemblyInfo.cs
+C:\Users\girij\OneDrive\Desktop\full stack\banking-management\obj\Debug\net10.0\banking-management.csproj.CoreCompileInputs.cache
+C:\Users\girij\OneDrive\Desktop\full stack\banking-management\obj\Debug\net10.0\banking-management.sourcelink.json
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\obj\Debug\net10.0\banking-management.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\obj\Debug\net10.0\banking-management.AssemblyInfoInputs.cache
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\obj\Debug\net10.0\banking-management.AssemblyInfo.cs
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\obj\Debug\net10.0\banking-management.csproj.CoreCompileInputs.cache
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\obj\Debug\net10.0\banking-management.sourcelink.json
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\bin\Debug\net10.0\banking-management.exe
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\bin\Debug\net10.0\banking-management.deps.json
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\bin\Debug\net10.0\banking-management.runtimeconfig.json
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\bin\Debug\net10.0\banking-management.dll
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\bin\Debug\net10.0\banking-management.pdb
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\obj\Debug\net10.0\banking-management.dll
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\obj\Debug\net10.0\refint\banking-management.dll
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\obj\Debug\net10.0\banking-management.pdb
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\obj\Debug\net10.0\banking-management.genruntimeconfig.cache
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\banking-management\obj\Debug\net10.0\ref\banking-management.dll
