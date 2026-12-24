@@ -1,0 +1,15 @@
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\bin\Debug\net10.0\VehicleRent.exe
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\bin\Debug\net10.0\VehicleRent.deps.json
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\bin\Debug\net10.0\VehicleRent.runtimeconfig.json
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\bin\Debug\net10.0\VehicleRent.dll
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\bin\Debug\net10.0\VehicleRent.pdb
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\obj\Debug\net10.0\VehicleRent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\obj\Debug\net10.0\VehicleRent.AssemblyInfoInputs.cache
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\obj\Debug\net10.0\VehicleRent.AssemblyInfo.cs
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\obj\Debug\net10.0\VehicleRent.csproj.CoreCompileInputs.cache
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\obj\Debug\net10.0\VehicleRent.sourcelink.json
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\obj\Debug\net10.0\VehicleRent.dll
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\obj\Debug\net10.0\refint\VehicleRent.dll
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\obj\Debug\net10.0\VehicleRent.pdb
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\obj\Debug\net10.0\VehicleRent.genruntimeconfig.cache
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\VehicleRent\obj\Debug\net10.0\ref\VehicleRent.dll
