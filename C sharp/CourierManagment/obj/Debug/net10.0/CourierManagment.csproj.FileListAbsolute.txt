@@ -1,0 +1,15 @@
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\bin\Debug\net10.0\CourierManagment.exe
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\bin\Debug\net10.0\CourierManagment.deps.json
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\bin\Debug\net10.0\CourierManagment.runtimeconfig.json
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\bin\Debug\net10.0\CourierManagment.dll
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\bin\Debug\net10.0\CourierManagment.pdb
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\obj\Debug\net10.0\CourierManagment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\obj\Debug\net10.0\CourierManagment.AssemblyInfoInputs.cache
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\obj\Debug\net10.0\CourierManagment.AssemblyInfo.cs
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\obj\Debug\net10.0\CourierManagment.csproj.CoreCompileInputs.cache
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\obj\Debug\net10.0\CourierManagment.sourcelink.json
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\obj\Debug\net10.0\CourierManagment.dll
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\obj\Debug\net10.0\refint\CourierManagment.dll
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\obj\Debug\net10.0\CourierManagment.pdb
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\obj\Debug\net10.0\CourierManagment.genruntimeconfig.cache
+C:\Users\girij\OneDrive\Desktop\full stack\C sharp\CourierManagment\obj\Debug\net10.0\ref\CourierManagment.dll
